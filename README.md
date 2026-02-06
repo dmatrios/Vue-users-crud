@@ -50,7 +50,6 @@ Aplicación **SPA** desarrollada con **Vue 3 + TypeScript** que consume la API p
 
 * **lucide-vue-next**
 
-  * Íconos SVG modernos y livianos
 
 ---
 
@@ -123,7 +122,7 @@ src/
 * Modal de confirmación
 * Eliminación local por `id`
 
-> ❗ **No se realiza ningún POST/PUT/DELETE a la API**, cumpliendo el requisito de no persistir cambios.
+> ❗ **No se realiza ningún POST/PUT/DELETE a la API**
 
 ---
 
@@ -179,8 +178,6 @@ src/
 * Modales accesibles
 * Estados vacíos bien comunicados
 
-No se utilizó ninguna librería de UI preconstruida para demostrar control total del diseño.
-
 ---
 
 ## 🚫 Decisiones conscientes
@@ -189,7 +186,6 @@ No se utilizó ninguna librería de UI preconstruida para demostrar control tota
 * ❌ No se usó backend propio
 * ❌ No se sobre-ingenierizó la solución
 
-Estas decisiones se tomaron para respetar **estrictamente el alcance de la prueba**.
 
 ---
 
@@ -202,15 +198,9 @@ npm run dev
 
 ---
 
-## 📹 Video de explicación
-
-El funcionamiento y la arquitectura del proyecto se explican en el video grabado con **Loom**, incluido en el correo de entrega.
-
----
-
 ## 📌 Conclusión
 
-Este proyecto demuestra:
+En este proyecto:
 
 * Consumo correcto de APIs REST
 * Manejo de estado con Pinia
@@ -218,4 +208,3 @@ Este proyecto demuestra:
 * UX cuidada y profesional
 * Código limpio y escalable
 
-Diseñado no solo para aprobar la prueba, sino como base real de un proyecto frontend moderno.
