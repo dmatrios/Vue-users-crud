@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+.dark {
+  color-scheme: dark;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ===== Botones ===== */
+.btn {
+  @apply inline-flex items-center justify-center gap-2
+    rounded-xl px-4 py-2 text-sm font-medium
+    transition-[transform,box-shadow,background-color,border-color,color,opacity]
+    duration-200 ease-out
+    select-none;
+}
+
+.btn:active {
+  transform: translateY(0px) scale(0.99);
+}
+
+/* Primary (claro/oscuro) */
+.btn-primary {
+  @apply bg-zinc-900 text-zinc-50 shadow-sm
+    hover:-translate-y-0.5 hover:shadow-md
+    dark:bg-zinc-100 dark:text-zinc-900;
+}
+
+/* Secondary */
+.btn-secondary {
+  @apply border border-zinc-200 bg-white text-zinc-900
+    hover:-translate-y-0.5 hover:shadow-md hover:border-zinc-300
+    dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-100
+    dark:hover:border-zinc-700;
+}
+
+/* Danger */
+.btn-danger {
+  @apply border border-red-200 bg-red-50 text-red-700
+    hover:-translate-y-0.5 hover:shadow-md hover:border-red-300
+    dark:border-red-900/50 dark:bg-red-950/40 dark:text-red-200
+    dark:hover:border-red-700/70;
+}
+
+/* FAB (theme button) */
+.fab-btn {
+  @apply fixed bottom-5 right-5 z-50
+    h-12 w-12 rounded-2xl
+    border border-zinc-200 bg-white text-zinc-900
+    shadow-lg shadow-zinc-900/10
+    transition-[transform,box-shadow,background-color,border-color]
+    duration-200 ease-out
+    hover:-translate-y-0.5 hover:shadow-xl
+    active:translate-y-0
+    dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-100;
+}
+
+
+.theme-switch {
+  @apply fixed bottom-5 right-5 z-50 select-none;
+}
+
+.theme-switch-track {
+  @apply relative block h-12 w-[92px] rounded-2xl
+    border border-zinc-200 bg-white/80 backdrop-blur
+    shadow-lg shadow-zinc-900/10
+    transition-[transform,box-shadow,background-color,border-color]
+    duration-200 ease-out
+    hover:-translate-y-0.5 hover:shadow-xl
+    active:translate-y-0
+    dark:border-zinc-800 dark:bg-zinc-950/80 dark:shadow-none;
+}
+
+.theme-switch-thumb {
+  @apply absolute left-1 top-1 flex h-10 w-10 items-center justify-center rounded-xl
+    border border-zinc-200 bg-zinc-50 text-zinc-900
+    shadow-sm
+    transition-[transform,background-color,border-color,color,box-shadow]
+    duration-200 ease-out
+    dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-100;
+  transform: translateX(0);
+}
+
+.theme-switch-thumb.is-dark {
+  transform: translateX(40px);
+}
